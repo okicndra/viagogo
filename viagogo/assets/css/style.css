@@ -1,0 +1,362 @@
+/* Custom Styles */
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.event-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.event-image {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.event-detail-image {
+    max-height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.ticket-card {
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.3s;
+}
+
+.ticket-card:hover {
+    border-color: var(--primary-color);
+}
+
+.ticket-card.selected {
+    border-color: var(--primary-color);
+    background-color: #f0f7ff;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--success-color);
+}
+
+.cart-item {
+    border-bottom: 1px solid #dee2e6;
+    padding: 1rem 0;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.badge {
+    font-size: 0.75rem;
+}
+
+.table-responsive {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.btn {
+    border-radius: 6px;
+    padding: 0.5rem 1.5rem;
+}
+
+.alert {
+    border-radius: 8px;
+}
+
+.card {
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.form-control, .form-select {
+    border-radius: 6px;
+}
+
+.login-container {
+    max-width: 400px;
+    margin: 50px auto;
+}
+
+.admin-sidebar {
+    min-height: calc(100vh - 56px);
+    background-color: #f8f9fa;
+    padding: 20px 0;
+}
+
+.admin-sidebar .nav-link {
+    color: #495057;
+    padding: 10px 20px;
+    border-radius: 4px;
+    margin: 5px 10px;
+}
+
+.admin-sidebar .nav-link:hover,
+.admin-sidebar .nav-link.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.admin-content {
+    padding: 20px;
+}
+
+.stats-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.stats-card.success {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+}
+
+.stats-card.warning {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.stats-card.info {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.stats-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Payment Method Cards */
+.payment-method-card {
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.payment-method-card:hover {
+    border-color: var(--primary-color);
+    background-color: #f8f9fa;
+}
+
+.payment-method-card.selected {
+    border-color: var(--primary-color);
+    background-color: #e7f3ff;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    padding: 60px 20px;
+}
+
+/* Improved Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 12px 12px 0 0 !important;
+    padding: 1rem 1.5rem;
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+    padding: 0.6rem 1.8rem;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #653a8f 100%);
+}
+
+/* Forms */
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Tables */
+.table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Alerts */
+.alert {
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Login Container */
+.login-container {
+    max-width: 450px;
+    margin: 80px auto;
+}
+
+.login-container .card {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Admin Improvements */
+.admin-content {
+    background-color: #f8f9fa;
+    min-height: calc(100vh - 56px);
+    padding: 30px;
+}
+
+.admin-sidebar {
+    background: linear-gradient(180deg, #2c3e50 0%, #34495e 100%);
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.admin-sidebar .nav-link {
+    color: #ecf0f1;
+    border-radius: 8px;
+    margin: 5px 10px;
+    transition: all 0.3s;
+}
+
+.admin-sidebar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+}
+
+.admin-sidebar .nav-link.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-weight: 600;
+}
+
+/* Chart Container */
+#revenueChart {
+    max-height: 400px;
+}
+
+/* Sticky Total Payment */
+.sticky-total {
+    position: sticky !important;
+    top: 20px !important;
+    z-index: 10 !important;
+    background-color: #d1ecf1 !important;
+    border: 2px solid #0dcaf0 !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15) !important;
+    margin-bottom: 15px !important;
+}
+
+#total-payment {
+    font-weight: bold;
+    color: #0d6efd !important;
+}
+
+/* Sticky Transfer Info */
+.sticky-transfer-info {
+    position: sticky !important;
+    top: 20px !important;
+    z-index: 9 !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15) !important;
+    margin-bottom: 15px !important;
+}
+
+/* E-Wallet Transfer Info */
+#ewallet_transfer_info {
+    background-color: #fff3cd !important;
+    border: 2px solid #ffc107 !important;
+}
+
+/* Bank Transfer Info */
+#bank_transfer_info {
+    background-color: #d1ecf1 !important;
+    border: 2px solid #0dcaf0 !important;
+}
+
+@media (max-width: 768px) {
+    .event-image {
+        height: 150px;
+    }
+    
+    .stats-number {
+        font-size: 2rem;
+    }
+    
+    .admin-content {
+        padding: 15px;
+    }
+    
+    .hero-section {
+        padding: 40px 15px;
+    }
+    
+    .sticky-total {
+        position: relative !important;
+        top: 0 !important;
+    }
+}
+
